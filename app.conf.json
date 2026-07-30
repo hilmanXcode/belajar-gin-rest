@@ -1,0 +1,18 @@
+{
+    "database":{
+        "user": "manz",
+        "pass": "supersecretpassword",
+        "dbname": "go-rest-api",
+        "host": "127.0.0.1",
+        "port": "3306"
+    },
+    "jwt": {
+        "secret-key": "jwt-go-rest-api-asdkqje123asd"
+    },
+    "redis": {
+        "address" : "127.0.0.1",
+        "port": "6379",
+        "password": "",
+        "db": 0
+    }
+}
